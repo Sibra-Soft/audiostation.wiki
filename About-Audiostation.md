@@ -4,15 +4,6 @@
 
 Audiostation is an old school media player that can be installed on Windows systems. The program can play all common audio files like (*.mp3, *.wav, etc). It has a record function, and all the elements to play your favorite music files.
 
-#### Contribute to the project
-
-Your contributions are greatly welcome
-
-- [Translate Audiostation](/Docs/translations.md)
-- [Contribute fixes](/Docs/contribution.md)
-- [Report errors and suggest improvements](/Docs/report-bugs.md)
-- [Donate](/Docs/donations.md)
-
 #### Application File Support
 
 **Supported Audio Files**
