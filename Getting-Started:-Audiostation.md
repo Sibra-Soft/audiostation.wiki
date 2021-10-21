@@ -26,3 +26,11 @@ Launches or closes the DAT component.
 ## MIDI Player
 
 ![screenshot_midi_section](https://www.audiostation.org/images/audiostation-section-midi.png)
+
+### Section Components
+
+1. Playlist
+2. Settings
+3. Audio Transport Buttons
+4. Tracks
+5. Elapsed Time
