@@ -29,8 +29,12 @@ Launches or closes the DAT component.
 
 ### Section Components
 
-1. Playlist
-2. Settings
-3. Audio Transport Buttons
-4. Tracks
-5. Elapsed Time
+| # | Name                     | Description |
+|---|--------------------------|-------------|
+| 1 | Playlist                 |             |
+| 2 | Settings                 |             |
+| 3 | Audio Transport Controls |             |
+| 4 | Elapsed Time             |             |
+| 5 | Track                    |             |
+| 6 | Filename Display         |             |
+| 7 | Floppy Animation         |             |
