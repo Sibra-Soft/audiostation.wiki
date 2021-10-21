@@ -1,6 +1,6 @@
 # Overview
 
-![screenshot](https://www.audiostation.org/images/audiostation_mp3_player.png)
+![screenshot_main_application](https://www.audiostation.org/images/audiostation_mp3_player.png)
 
 ## Power Bar
 The Power Bar launches the various Audiostation components. Each component is launched by pressing the appropriate icon button. To close a component, press the icon button again.
@@ -8,11 +8,21 @@ The Power Bar launches the various Audiostation components. Each component is la
 ### Power
 Terminates the Audiostation application.
 
-### Mixer
-Launches or closes the Mixer Component.
-
 ### CD
-Launches or closes the CD Player Component.
+Launches or closes the CD Player component.
+
+### MIDI
+Launches or closes the MIDI Player component.
+
+### Mixer
+Launches or closes the Mixer component.
+
+### Clock
+Launches or closes the clock component.
 
 ### Digital Audio Transport
-Launches or closes the DAT Component. 
+Launches or closes the DAT component.
+
+## MIDI Player
+
+![screenshot_midi_section](https://www.audiostation.org/images/audiostation-section-midi.png)
