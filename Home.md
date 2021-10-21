@@ -56,7 +56,7 @@ The Audiostation installation package is available at the following recources
 You can choose one of these packages to download and install Audiostation.  
 Approximate package size: **160 MB**
 
-Use our: [Installation Guide](/Docs/how-to-install.md) to see how to install Audiostation
+Use our: [Installation Guide](/Sibra-Soft/Audiostation/wiki/Getting-Started:-Audiostation#installation) to see how to install Audiostation
 
 #### Development
 
