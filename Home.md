@@ -4,7 +4,7 @@
 
 Audiostation is an old school media player that can be installed on Windows systems. The program can play all common audio files like (*.mp3, *.wav, etc). It has a record function, and all the elements to play your favorite music files.
 
-#### Application File Support
+#### File support
 
 **Supported Audio Files**
 
@@ -45,14 +45,13 @@ Audiostation is an old school media player that can be installed on Windows syst
 
 ** The convertion column tells you if a file must be converted before it can be played by Audiostation.
 
-#### Installation & Packages
+#### Installation packages
 
 The Audiostation installation package is available at the following recources
 
 - Website package
 - Sourceforge package
 - Softpedia package
-- Chocolatey package
 
 You can choose one of these packages to download and install Audiostation.  
 Approximate package size: **160 MB**
@@ -82,7 +81,7 @@ Below you will find a list of the most common used dependencies
 | win32             | Holds all the icons used for Audiostation                   | dll  |
 | unzip32           | Library for unzipping zip files                             | dll  |
 
-#### Installation Package Contents
+#### Installation package content
 
 The Audiostation installation package contains the following files:
 
