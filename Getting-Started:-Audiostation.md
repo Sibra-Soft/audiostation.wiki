@@ -29,12 +29,12 @@ Launches or closes the DAT component.
 
 ### Section Components
 
-| # | Name                     | Description |
-|---|--------------------------|-------------|
-| 1 | Playlist                 |             |
-| 2 | Settings                 |             |
-| 3 | Audio Transport Controls |             |
-| 4 | Elapsed Time             |             |
-| 5 | Track                    |             |
-| 6 | Filename Display         |             |
-| 7 | Floppy Animation         |             |
+| # | Name                     | Description                                              |
+|---|--------------------------|----------------------------------------------------------|
+| 1 | Playlist                 | Open the playlist editor                                 |
+| 2 | Settings                 | Open de Audiostation settings dialog                     |
+| 3 | Audio Transport Controls | Use the controls to start, stop, pause the current audio |
+| 4 | Elapsed Time             | The elapsed playtime of the midi file                    |
+| 5 | Track                    | The current track number of the playlist                 |
+| 6 | Filename Display         | The filename of the current track                        |
+| 7 | Floppy Animation         | The animation of the floppy drive                        |
