@@ -38,3 +38,21 @@ Launches or closes the DAT component.
 | 5 | Track                    | The current track number of the playlist                 |
 | 6 | Filename Display         | The filename of the current track                        |
 | 7 | Floppy Animation         | The animation of the floppy drive                        |
+
+## MP3/DAT Player
+
+![screenshot_midi_section](https://www.audiostation.org/images/audiostation-section-mp3.png)
+
+### Section Components
+
+| # | Name                     | Description                                              |
+|---|--------------------------|----------------------------------------------------------|
+| 1 | Playlist                 | Open the playlist editor                                 |
+| 2 | Settings                 | Open de Audiostation settings dialog                     |
+| 3 | Burger Button            | Open the burger menu for more playback options           |
+| 4 | Record Button            | Use the record button to start recording PC audio        |
+| 5 | Audio Transport Controls | Use the controls to start, stop, pause the current audio |
+| 6 | Elapsed Time             | The elapsed playtime of the audio file                   |
+| 7 | Track                    | The current track number of the playlist                 |
+| 8 | Filename Display         | The filename of the current track                        |
+| 9 | Tape Animation           | The animation of the tape drive                          |
