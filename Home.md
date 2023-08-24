@@ -97,7 +97,7 @@ Total package size compressed: 160 MB
 
 This is a guide to contributing to the Audiostation open source project on Github.
 
-### Step 1: Setup a working copy of the project
+### Step 1: Clone from Github
 
 Firstly you need a local fork of the the project, so go ahead and press the “fork” button in GitHub. This will create a copy of the repository in your own GitHub account and you’ll see a note that it’s been forked underneath the project name:
 
@@ -118,7 +118,7 @@ $ git remote add upstream git@github.com: Sibra-Soft/Audiostation.git
 1. *origin* which points to your GitHub fork of the project. You can read and write to this remote.
 2. *upstream* which points to the main project’s GitHub repository. You can only read from this remote.
 
-### Step 2: Get it working on your machine
+### Step 2: Setup the project
 
 Now that you have the source code, get it working on your computer.
 
