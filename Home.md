@@ -1,4 +1,4 @@
-![Logo](https://www.audiostation.org/images/logo.png)
+![logo](https://github.com/Sibra-Soft/audiostation/blob/ddbb404f3e107a2c83412135383abae5c756ab20/logo.jpg)
 
 # Audiostation
 
@@ -8,40 +8,33 @@ Audiostation is an old school media player that can be installed on Windows syst
 
 **Supported Audio Files**
 
-| Type  | Description                          | Convertion ** |
-| ----- | ------------------------------------ | ------------- |
-| MP2   | MPEG-1 Layer 2                       |               |
-| M4A   | MPEG-4 Layer 4 Audio                 |               |
-| RA    | Real Audio                           | Needed        |
-| RM    | Real Media                           | Needed        |
-| CDA   | CD Audio                             |               |
-| WAV   | Microsoft WaveForm Audio             |               |
-| AIF   | Audio Interchange File               |               |
-| AAC   | Advanced Audio Coding                |               |
-| SND   | Sun Microsystems Sound               |               |
-| AU    | Sun Microsystems Audio               |               |
-| WMA   | Windows Media Audio                  |               |
-| RMI   | Musical Instrument Digital Interface | Needed        |
-| ACT   | Voice File Format                    | Needed        |
-| CAF   | Apple Core Format                    | Needed        |
-| WSAUD | Westwood Studios Audio               | Needed        |
-| W64   | Sony Wave64                          | Needed        |
-| OGG   | OGG Sound File                       | Needed        |
-| AMO   | Sony Opend Audio                     | Needed        |
-| VOC   | Creative Voice                       | Needed        |
-| MID   | Midi                                 |               |
-| KAR   | Karaoke Midi File                    |               |
-| SID   | Commodore 64 Sound Files             |               |
-| MUS   | Sibra-Soft Beep Symphony             |               |
+| File Type  | Description                          | Type | Convertion ** |
+| ----- | ------------------------------------ | ------------- | ------------- |
+| MP1   | MPEG-1 Layer 1                       | Audio              |
+| MP2   | MPEG-1 Layer 2                       | Audio                            |
+| MP3   | MPEG-1 Layer 3                       | Audio                            |
+| M4A   | MPEG-4 Layer 4 Audio                 | Audio                            |
+| CDA   | CD Audio                             | Audio                            |
+| WAV   | Microsoft WaveForm Audio             | Audio                            |
+| AIF   | Audio Interchange File               | Audio                            |
+| AAC   | Advanced Audio Coding                | Audio                            |
+| WMA   | Windows Media Audio                  | Audio                            |
+| OGG   | OGG Sound File                       | Audio                            |
+| FLAC  | Free Lossless Audio Codec            | Audio              |
+| SID   | Commodore 64 Sound Files             | Audio              |
+| RMI   | Musical Instrument Digital Interface | Midi              |
+| MID   | Midi                                 | Midi                            |
+| KAR   | Karaoke Midi File                    | Midi                            |
+| MUS   | Sibra-Soft Beep Symphony             | Midi                            |
 
 **Supported Playlist Files**
 
-| Type | Description                        | Convertion ** |
-| ---- | ---------------------------------- | ------------- |
-| PLS  | ShoutCast Playlist File            |               |
-| WPL  | Windows Media Player Playlist File |               |
-| APL  | Audiostation Playlist File         |               |
-| M3U  | Playlist File                      |               |
+| Type | Description                        |
+| ---- | ---------------------------------- |
+| PLS  | ShoutCast Playlist File            |
+| WPL  | Windows Media Player Playlist File |
+| APL  | Audiostation Playlist File         |
+| M3U  | Playlist File                      |
 
 ** The convertion column tells you if a file must be converted before it can be played by Audiostation.
 
