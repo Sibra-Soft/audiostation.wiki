@@ -143,7 +143,7 @@ This is the fun bit where you get to contribute to the project. It’s usually b
 
 Now that you have picks an issue, reproduce it on your version. Once you have reproduced it, read the code to work out where the problem is. Once you’ve found the code problem, you can move on to fixing it.
 
-#### Donate
+# Donate
 
 If you don’t have the skills or the time required to contribute some work, we gladly accept donations. They allow us to spend the time required to update Audiostation and add all your ideas and fixes.
 
