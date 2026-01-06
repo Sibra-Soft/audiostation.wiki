@@ -1,1 +1,0 @@
-Audiostation uses the Adio Audio Library as base for the application. The library provides all the functionality needed for playing music and interacting with the operating system.
